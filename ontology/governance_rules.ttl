@@ -1,0 +1,17 @@
+@prefix : <https://salmanaboud.com/context-layer/ontology#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Rules for every table that ends up in something people read.
+:PublishedTableRules a sh:NodeShape ;
+    sh:targetClass :PublishedTable ;
+    sh:property :MeaningRule , :CheckRule .
+:MeaningRule a sh:PropertyShape ; sh:path :meaning ; sh:minCount 1 ;
+    sh:message "A published table must say what it means." .
+:CheckRule a sh:PropertyShape ; sh:path :checksRunning ; sh:minInclusive 1 ;
+    sh:message "A published table must have at least one running check." .
+:ProductRules a sh:NodeShape ;
+    sh:targetClass :Product ;
+    sh:property :OwnerRule .
+:OwnerRule a sh:PropertyShape ; sh:path :owner ; sh:minCount 1 ;
+    sh:message "A product must have an owner." .

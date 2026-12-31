@@ -1,0 +1,20 @@
+@prefix : <https://salmanaboud.com/context-layer/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ; rdfs:label "Context layer for a data warehouse" .
+
+:DataAsset a owl:Class ; rdfs:comment "Anything data can come from or go to." .
+:Source a owl:Class ; rdfs:subClassOf :DataAsset ; rdfs:comment "Raw data as it arrives from outside." .
+:Reference a owl:Class ; rdfs:subClassOf :DataAsset ; rdfs:comment "A small list kept by hand." .
+:Table a owl:Class ; rdfs:subClassOf :DataAsset ; rdfs:comment "A table built inside the warehouse." .
+:PublishedTable a owl:Class ; rdfs:subClassOf :Table ; rdfs:comment "A table that ends up in a published product." .
+:Product a owl:Class ; rdfs:subClassOf :DataAsset ; rdfs:comment "A report, map or open dataset people use." .
+
+:feeds a owl:ObjectProperty ; rdfs:domain :DataAsset ; rdfs:range :DataAsset ; rdfs:comment "Direct step in the data lineage." .
+:builtFrom a owl:ObjectProperty ; owl:inverseOf :feeds .
+:meaning a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "What the asset means, written by a person." .
+:checksRunning a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:comment "Automatic checks that run today." .
+:checksSwitchedOff a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:comment "Checks that are written but do not run." .
+:owner a owl:DatatypeProperty ; rdfs:range xsd:string .

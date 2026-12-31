@@ -1,0 +1,364 @@
+part,change,date,tables,method,share_found
+older,2832a65749,2026-04-30,4,Text search only,1.0
+older,2832a65749,2026-04-30,4,Lineage only,0.0
+older,2832a65749,2026-04-30,4,Context layer (both),0.833
+older,51398e84f6,2026-04-30,2,Text search only,0.5
+older,51398e84f6,2026-04-30,2,Lineage only,0.0
+older,51398e84f6,2026-04-30,2,Context layer (both),0.5
+older,b0e02bd1e8,2026-04-27,2,Text search only,1.0
+older,b0e02bd1e8,2026-04-27,2,Lineage only,0.5
+older,b0e02bd1e8,2026-04-27,2,Context layer (both),1.0
+older,2af86094eb,2026-04-24,2,Text search only,1.0
+older,2af86094eb,2026-04-24,2,Lineage only,0.0
+older,2af86094eb,2026-04-24,2,Context layer (both),1.0
+older,048b0135fb,2026-04-21,2,Text search only,1.0
+older,048b0135fb,2026-04-21,2,Lineage only,0.5
+older,048b0135fb,2026-04-21,2,Context layer (both),1.0
+older,17f696d997,2026-04-14,2,Text search only,1.0
+older,17f696d997,2026-04-14,2,Lineage only,0.5
+older,17f696d997,2026-04-14,2,Context layer (both),1.0
+older,f6a096b98b,2026-04-14,5,Text search only,0.3
+older,f6a096b98b,2026-04-14,5,Lineage only,0.1
+older,f6a096b98b,2026-04-14,5,Context layer (both),0.25
+older,2437ff5c62,2026-04-08,4,Text search only,1.0
+older,2437ff5c62,2026-04-08,4,Lineage only,0.0
+older,2437ff5c62,2026-04-08,4,Context layer (both),0.667
+older,24308b9e8b,2026-04-08,3,Text search only,0.333
+older,24308b9e8b,2026-04-08,3,Lineage only,0.333
+older,24308b9e8b,2026-04-08,3,Context layer (both),1.0
+older,c7010cbcf8,2026-03-25,5,Text search only,1.0
+older,c7010cbcf8,2026-03-25,5,Lineage only,0.35
+older,c7010cbcf8,2026-03-25,5,Context layer (both),0.95
+older,1b4eedd08e,2026-03-20,2,Text search only,1.0
+older,1b4eedd08e,2026-03-20,2,Lineage only,0.0
+older,1b4eedd08e,2026-03-20,2,Context layer (both),1.0
+older,888f6148f2,2026-03-19,3,Text search only,0.333
+older,888f6148f2,2026-03-19,3,Lineage only,0.0
+older,888f6148f2,2026-03-19,3,Context layer (both),0.5
+older,ed0dc522d4,2026-03-09,5,Text search only,0.15
+older,ed0dc522d4,2026-03-09,5,Lineage only,0.45
+older,ed0dc522d4,2026-03-09,5,Context layer (both),0.8
+older,ca6c34beec,2026-03-03,2,Text search only,0.0
+older,ca6c34beec,2026-03-03,2,Lineage only,0.5
+older,ca6c34beec,2026-03-03,2,Context layer (both),1.0
+older,afa2284dec,2026-03-02,4,Text search only,0.167
+older,afa2284dec,2026-03-02,4,Lineage only,0.083
+older,afa2284dec,2026-03-02,4,Context layer (both),0.25
+older,8a6fe95113,2026-02-24,8,Text search only,0.464
+older,8a6fe95113,2026-02-24,8,Lineage only,0.0
+older,8a6fe95113,2026-02-24,8,Context layer (both),0.393
+older,b2c6072d99,2026-02-12,2,Text search only,0.0
+older,b2c6072d99,2026-02-12,2,Lineage only,0.0
+older,b2c6072d99,2026-02-12,2,Context layer (both),0.0
+older,f26b2970ab,2026-02-06,6,Text search only,0.367
+older,f26b2970ab,2026-02-06,6,Lineage only,0.2
+older,f26b2970ab,2026-02-06,6,Context layer (both),0.4
+older,2457c31da8,2026-02-05,5,Text search only,0.6
+older,2457c31da8,2026-02-05,5,Lineage only,0.3
+older,2457c31da8,2026-02-05,5,Context layer (both),0.6
+older,77567553a1,2026-02-03,4,Text search only,0.667
+older,77567553a1,2026-02-03,4,Lineage only,0.167
+older,77567553a1,2026-02-03,4,Context layer (both),0.5
+older,66beffa3bf,2026-01-29,3,Text search only,1.0
+older,66beffa3bf,2026-01-29,3,Lineage only,0.333
+older,66beffa3bf,2026-01-29,3,Context layer (both),1.0
+older,f44410543f,2026-01-27,2,Text search only,1.0
+older,f44410543f,2026-01-27,2,Lineage only,0.0
+older,f44410543f,2026-01-27,2,Context layer (both),1.0
+older,de3f313440,2026-01-20,6,Text search only,0.3
+older,de3f313440,2026-01-20,6,Lineage only,0.167
+older,de3f313440,2026-01-20,6,Context layer (both),0.267
+older,09080a91dd,2026-01-15,4,Text search only,0.417
+older,09080a91dd,2026-01-15,4,Lineage only,0.333
+older,09080a91dd,2026-01-15,4,Context layer (both),0.667
+older,991648bf6b,2026-01-12,5,Text search only,0.9
+older,991648bf6b,2026-01-12,5,Lineage only,0.1
+older,991648bf6b,2026-01-12,5,Context layer (both),0.75
+older,5643e3cfaf,2026-01-09,2,Text search only,0.0
+older,5643e3cfaf,2026-01-09,2,Lineage only,0.5
+older,5643e3cfaf,2026-01-09,2,Context layer (both),0.5
+older,b111f6f570,2026-01-06,4,Text search only,1.0
+older,b111f6f570,2026-01-06,4,Lineage only,0.0
+older,b111f6f570,2026-01-06,4,Context layer (both),0.833
+older,49c992d5cd,2026-01-05,4,Text search only,0.417
+older,49c992d5cd,2026-01-05,4,Lineage only,0.5
+older,49c992d5cd,2026-01-05,4,Context layer (both),0.833
+older,3e5dcd7c0d,2026-01-02,8,Text search only,0.482
+older,3e5dcd7c0d,2026-01-02,8,Lineage only,0.054
+older,3e5dcd7c0d,2026-01-02,8,Context layer (both),0.232
+older,6a9eae65a2,2025-12-29,3,Text search only,1.0
+older,6a9eae65a2,2025-12-29,3,Lineage only,0.333
+older,6a9eae65a2,2025-12-29,3,Context layer (both),1.0
+older,d844344690,2025-12-17,7,Text search only,0.262
+older,d844344690,2025-12-17,7,Lineage only,0.024
+older,d844344690,2025-12-17,7,Context layer (both),0.238
+older,28cb3f27bd,2025-12-05,6,Text search only,0.333
+older,28cb3f27bd,2025-12-05,6,Lineage only,0.2
+older,28cb3f27bd,2025-12-05,6,Context layer (both),0.333
+older,a91bd2ffb6,2025-11-20,6,Text search only,0.533
+older,a91bd2ffb6,2025-11-20,6,Lineage only,0.1
+older,a91bd2ffb6,2025-11-20,6,Context layer (both),0.367
+older,1c8447b901,2025-11-10,4,Text search only,0.667
+older,1c8447b901,2025-11-10,4,Lineage only,0.167
+older,1c8447b901,2025-11-10,4,Context layer (both),0.667
+older,03cd24b35a,2025-11-05,3,Text search only,1.0
+older,03cd24b35a,2025-11-05,3,Lineage only,0.167
+older,03cd24b35a,2025-11-05,3,Context layer (both),0.5
+older,00606e4f3b,2025-10-29,3,Text search only,0.333
+older,00606e4f3b,2025-10-29,3,Lineage only,0.333
+older,00606e4f3b,2025-10-29,3,Context layer (both),0.333
+older,131b34bf5a,2025-10-28,2,Text search only,0.0
+older,131b34bf5a,2025-10-28,2,Lineage only,0.5
+older,131b34bf5a,2025-10-28,2,Context layer (both),0.5
+older,2bbdb72e53,2025-10-15,3,Text search only,1.0
+older,2bbdb72e53,2025-10-15,3,Lineage only,0.5
+older,2bbdb72e53,2025-10-15,3,Context layer (both),1.0
+older,08f3f527bb,2025-10-14,10,Text search only,0.733
+older,08f3f527bb,2025-10-14,10,Lineage only,0.0
+older,08f3f527bb,2025-10-14,10,Context layer (both),0.4
+older,8abc49c05e,2025-10-01,2,Text search only,1.0
+older,8abc49c05e,2025-10-01,2,Lineage only,0.5
+older,8abc49c05e,2025-10-01,2,Context layer (both),1.0
+older,f1ede21c76,2025-09-25,2,Text search only,1.0
+older,f1ede21c76,2025-09-25,2,Lineage only,0.5
+older,f1ede21c76,2025-09-25,2,Context layer (both),1.0
+older,5d646f3aa0,2025-09-23,2,Text search only,1.0
+older,5d646f3aa0,2025-09-23,2,Lineage only,0.0
+older,5d646f3aa0,2025-09-23,2,Context layer (both),1.0
+older,918258d24b,2025-09-19,4,Text search only,0.833
+older,918258d24b,2025-09-19,4,Lineage only,0.417
+older,918258d24b,2025-09-19,4,Context layer (both),1.0
+older,86d81426c7,2025-09-19,4,Text search only,0.833
+older,86d81426c7,2025-09-19,4,Lineage only,0.417
+older,86d81426c7,2025-09-19,4,Context layer (both),1.0
+older,704b60d70a,2025-09-19,2,Text search only,1.0
+older,704b60d70a,2025-09-19,2,Lineage only,0.5
+older,704b60d70a,2025-09-19,2,Context layer (both),1.0
+older,ff59e7c167,2025-09-16,7,Text search only,0.857
+older,ff59e7c167,2025-09-16,7,Lineage only,0.071
+older,ff59e7c167,2025-09-16,7,Context layer (both),0.738
+older,c33917ab0a,2025-09-09,3,Text search only,0.167
+older,c33917ab0a,2025-09-09,3,Lineage only,0.5
+older,c33917ab0a,2025-09-09,3,Context layer (both),0.5
+older,0f96b16327,2025-08-18,2,Text search only,1.0
+older,0f96b16327,2025-08-18,2,Lineage only,0.5
+older,0f96b16327,2025-08-18,2,Context layer (both),1.0
+older,89c9c7a2d4,2025-08-15,3,Text search only,0.0
+older,89c9c7a2d4,2025-08-15,3,Lineage only,0.333
+older,89c9c7a2d4,2025-08-15,3,Context layer (both),0.333
+older,aecf60dea1,2025-08-12,4,Text search only,0.833
+older,aecf60dea1,2025-08-12,4,Lineage only,0.417
+older,aecf60dea1,2025-08-12,4,Context layer (both),1.0
+older,054525ec81,2025-08-06,2,Text search only,1.0
+older,054525ec81,2025-08-06,2,Lineage only,0.5
+older,054525ec81,2025-08-06,2,Context layer (both),1.0
+older,a87c00d86f,2025-08-05,3,Text search only,0.667
+older,a87c00d86f,2025-08-05,3,Lineage only,0.5
+older,a87c00d86f,2025-08-05,3,Context layer (both),0.833
+older,63c822134c,2025-07-25,4,Text search only,0.5
+older,63c822134c,2025-07-25,4,Lineage only,0.083
+older,63c822134c,2025-07-25,4,Context layer (both),0.5
+older,be33f60b9b,2025-07-24,12,Text search only,0.55
+older,be33f60b9b,2025-07-24,12,Lineage only,0.0
+older,be33f60b9b,2025-07-24,12,Context layer (both),0.358
+older,abfac21300,2025-07-23,12,Text search only,0.55
+older,abfac21300,2025-07-23,12,Lineage only,0.0
+older,abfac21300,2025-07-23,12,Context layer (both),0.358
+older,b53980dd23,2025-06-23,2,Text search only,1.0
+older,b53980dd23,2025-06-23,2,Lineage only,0.0
+older,b53980dd23,2025-06-23,2,Context layer (both),1.0
+older,a5fc8f33bf,2025-06-23,6,Text search only,0.233
+older,a5fc8f33bf,2025-06-23,6,Lineage only,0.3
+older,a5fc8f33bf,2025-06-23,6,Context layer (both),0.4
+older,f01ef6344b,2025-07-16,4,Text search only,0.5
+older,f01ef6344b,2025-07-16,4,Lineage only,0.0
+older,f01ef6344b,2025-07-16,4,Context layer (both),0.917
+older,7fd2478a52,2025-07-10,2,Text search only,0.0
+older,7fd2478a52,2025-07-10,2,Lineage only,0.5
+older,7fd2478a52,2025-07-10,2,Context layer (both),1.0
+older,a6a3e25b66,2025-07-03,2,Text search only,0.0
+older,a6a3e25b66,2025-07-03,2,Lineage only,0.0
+older,a6a3e25b66,2025-07-03,2,Context layer (both),0.0
+older,16a374d0f1,2025-06-10,4,Text search only,0.167
+older,16a374d0f1,2025-06-10,4,Lineage only,0.167
+older,16a374d0f1,2025-06-10,4,Context layer (both),0.25
+older,180dbd3c36,2025-05-06,5,Text search only,0.5
+older,180dbd3c36,2025-05-06,5,Lineage only,0.45
+older,180dbd3c36,2025-05-06,5,Context layer (both),0.75
+older,e6f2c779c3,2025-04-29,3,Text search only,0.167
+older,e6f2c779c3,2025-04-29,3,Lineage only,0.167
+older,e6f2c779c3,2025-04-29,3,Context layer (both),0.333
+older,b98af3c412,2025-04-22,11,Text search only,0.209
+older,b98af3c412,2025-04-22,11,Lineage only,0.173
+older,b98af3c412,2025-04-22,11,Context layer (both),0.282
+older,1fee9bed7d,2025-04-25,11,Text search only,0.618
+older,1fee9bed7d,2025-04-25,11,Lineage only,0.045
+older,1fee9bed7d,2025-04-25,11,Context layer (both),0.491
+older,4ce7cfef28,2025-04-18,2,Text search only,1.0
+older,4ce7cfef28,2025-04-18,2,Lineage only,0.5
+older,4ce7cfef28,2025-04-18,2,Context layer (both),1.0
+older,8a29341c11,2025-04-16,4,Text search only,0.333
+older,8a29341c11,2025-04-16,4,Lineage only,0.333
+older,8a29341c11,2025-04-16,4,Context layer (both),0.583
+older,633d704c16,2025-03-19,3,Text search only,0.167
+older,633d704c16,2025-03-19,3,Lineage only,0.5
+older,633d704c16,2025-03-19,3,Context layer (both),0.667
+older,fc91786319,2025-03-11,3,Text search only,0.167
+older,fc91786319,2025-03-11,3,Lineage only,0.5
+older,fc91786319,2025-03-11,3,Context layer (both),0.667
+older,48fd3121fe,2025-03-10,2,Text search only,1.0
+older,48fd3121fe,2025-03-10,2,Lineage only,0.5
+older,48fd3121fe,2025-03-10,2,Context layer (both),1.0
+older,c9d6af2526,2025-03-07,2,Text search only,1.0
+older,c9d6af2526,2025-03-07,2,Lineage only,0.5
+older,c9d6af2526,2025-03-07,2,Context layer (both),1.0
+older,32f6f461c4,2025-02-06,2,Text search only,1.0
+older,32f6f461c4,2025-02-06,2,Lineage only,0.0
+older,32f6f461c4,2025-02-06,2,Context layer (both),1.0
+older,bed2f488a4,2024-11-25,2,Text search only,0.5
+older,bed2f488a4,2024-11-25,2,Lineage only,0.5
+older,bed2f488a4,2024-11-25,2,Context layer (both),1.0
+older,0dfe3b65e7,2024-11-26,2,Text search only,0.0
+older,0dfe3b65e7,2024-11-26,2,Lineage only,0.5
+older,0dfe3b65e7,2024-11-26,2,Context layer (both),0.5
+older,671760a418,2024-10-09,3,Text search only,0.833
+older,671760a418,2024-10-09,3,Lineage only,0.0
+older,671760a418,2024-10-09,3,Context layer (both),0.833
+older,2bed915c22,2024-10-14,2,Text search only,1.0
+older,2bed915c22,2024-10-14,2,Lineage only,0.5
+older,2bed915c22,2024-10-14,2,Context layer (both),1.0
+older,81a31d902a,2024-10-01,9,Text search only,0.875
+older,81a31d902a,2024-10-01,9,Lineage only,0.056
+older,81a31d902a,2024-10-01,9,Context layer (both),0.792
+older,5cacd4aec3,2024-08-24,3,Text search only,0.167
+older,5cacd4aec3,2024-08-24,3,Lineage only,0.5
+older,5cacd4aec3,2024-08-24,3,Context layer (both),0.5
+older,796a3e178d,2024-08-18,2,Text search only,1.0
+older,796a3e178d,2024-08-18,2,Lineage only,0.0
+older,796a3e178d,2024-08-18,2,Context layer (both),1.0
+older,fd71594f3a,2024-08-02,2,Text search only,1.0
+older,fd71594f3a,2024-08-02,2,Lineage only,0.5
+older,fd71594f3a,2024-08-02,2,Context layer (both),1.0
+newest,3d58ef2bf2,2026-12-09,3,Text search only,0.333
+newest,3d58ef2bf2,2026-12-09,3,Lineage only,0.5
+newest,3d58ef2bf2,2026-12-09,3,Context layer (both),0.5
+newest,3a5f5460be,2026-12-01,4,Text search only,1.0
+newest,3a5f5460be,2026-12-01,4,Lineage only,0.333
+newest,3a5f5460be,2026-12-01,4,Context layer (both),0.917
+newest,a18b50758f,2026-11-19,5,Text search only,0.55
+newest,a18b50758f,2026-11-19,5,Lineage only,0.35
+newest,a18b50758f,2026-11-19,5,Context layer (both),0.8
+newest,c2eee660e8,2026-11-09,9,Text search only,0.389
+newest,c2eee660e8,2026-11-09,9,Lineage only,0.236
+newest,c2eee660e8,2026-11-09,9,Context layer (both),0.472
+newest,6b49eee1bb,2026-10-26,5,Text search only,0.85
+newest,6b49eee1bb,2026-10-26,5,Lineage only,0.3
+newest,6b49eee1bb,2026-10-26,5,Context layer (both),0.75
+newest,6f1cc4b76c,2026-10-15,2,Text search only,1.0
+newest,6f1cc4b76c,2026-10-15,2,Lineage only,0.5
+newest,6f1cc4b76c,2026-10-15,2,Context layer (both),1.0
+newest,ad497afc69,2026-10-14,7,Text search only,0.595
+newest,ad497afc69,2026-10-14,7,Lineage only,0.452
+newest,ad497afc69,2026-10-14,7,Context layer (both),0.714
+newest,34716dcc27,2026-10-12,2,Text search only,0.0
+newest,34716dcc27,2026-10-12,2,Lineage only,0.5
+newest,34716dcc27,2026-10-12,2,Context layer (both),0.5
+newest,ada5891daa,2026-09-29,4,Text search only,1.0
+newest,ada5891daa,2026-09-29,4,Lineage only,0.0
+newest,ada5891daa,2026-09-29,4,Context layer (both),0.833
+newest,248a326fb8,2026-09-17,7,Text search only,0.786
+newest,248a326fb8,2026-09-17,7,Lineage only,0.238
+newest,248a326fb8,2026-09-17,7,Context layer (both),0.738
+newest,c3ca603883,2026-09-02,11,Text search only,0.791
+newest,c3ca603883,2026-09-02,11,Lineage only,0.209
+newest,c3ca603883,2026-09-02,11,Context layer (both),0.545
+newest,be8ceca2f4,2026-09-02,2,Text search only,0.5
+newest,be8ceca2f4,2026-09-02,2,Lineage only,0.5
+newest,be8ceca2f4,2026-09-02,2,Context layer (both),1.0
+newest,6a6df64e2d,2026-08-25,6,Text search only,0.233
+newest,6a6df64e2d,2026-08-25,6,Lineage only,0.2
+newest,6a6df64e2d,2026-08-25,6,Context layer (both),0.4
+newest,b6a4ba5a4f,2026-08-18,4,Text search only,0.583
+newest,b6a4ba5a4f,2026-08-18,4,Lineage only,0.417
+newest,b6a4ba5a4f,2026-08-18,4,Context layer (both),1.0
+newest,a61247bd66,2026-08-13,4,Text search only,0.0
+newest,a61247bd66,2026-08-13,4,Lineage only,0.417
+newest,a61247bd66,2026-08-13,4,Context layer (both),0.667
+newest,3127f5747e,2026-08-13,6,Text search only,0.4
+newest,3127f5747e,2026-08-13,6,Lineage only,0.2
+newest,3127f5747e,2026-08-13,6,Context layer (both),0.467
+newest,00dfc5548c,2026-08-07,2,Text search only,1.0
+newest,00dfc5548c,2026-08-07,2,Lineage only,0.5
+newest,00dfc5548c,2026-08-07,2,Context layer (both),1.0
+newest,846a62bc9b,2026-08-05,2,Text search only,1.0
+newest,846a62bc9b,2026-08-05,2,Lineage only,0.5
+newest,846a62bc9b,2026-08-05,2,Context layer (both),1.0
+newest,54ffad28a7,2026-07-17,5,Text search only,0.35
+newest,54ffad28a7,2026-07-17,5,Lineage only,0.05
+newest,54ffad28a7,2026-07-17,5,Context layer (both),0.25
+newest,2917fcea01,2026-07-15,3,Text search only,0.333
+newest,2917fcea01,2026-07-15,3,Lineage only,0.167
+newest,2917fcea01,2026-07-15,3,Context layer (both),0.333
+newest,90e6ffa2fe,2026-07-14,4,Text search only,0.417
+newest,90e6ffa2fe,2026-07-14,4,Lineage only,0.5
+newest,90e6ffa2fe,2026-07-14,4,Context layer (both),0.75
+newest,382c32b2cf,2026-07-09,4,Text search only,0.333
+newest,382c32b2cf,2026-07-09,4,Lineage only,0.083
+newest,382c32b2cf,2026-07-09,4,Context layer (both),0.25
+newest,5a920d71bb,2026-07-07,2,Text search only,1.0
+newest,5a920d71bb,2026-07-07,2,Lineage only,0.5
+newest,5a920d71bb,2026-07-07,2,Context layer (both),1.0
+newest,ecfb7977e7,2026-07-03,4,Text search only,1.0
+newest,ecfb7977e7,2026-07-03,4,Lineage only,0.5
+newest,ecfb7977e7,2026-07-03,4,Context layer (both),1.0
+newest,1b89e916fc,2026-07-01,6,Text search only,0.667
+newest,1b89e916fc,2026-07-01,6,Lineage only,0.1
+newest,1b89e916fc,2026-07-01,6,Context layer (both),0.567
+newest,15414b015e,2026-06-24,2,Text search only,0.0
+newest,15414b015e,2026-06-24,2,Lineage only,0.0
+newest,15414b015e,2026-06-24,2,Context layer (both),0.0
+newest,506bdd0507,2026-06-22,5,Text search only,0.3
+newest,506bdd0507,2026-06-22,5,Lineage only,0.5
+newest,506bdd0507,2026-06-22,5,Context layer (both),0.6
+newest,50d27b7581,2026-06-11,3,Text search only,0.167
+newest,50d27b7581,2026-06-11,3,Lineage only,0.5
+newest,50d27b7581,2026-06-11,3,Context layer (both),0.5
+newest,5b241aa482,2026-06-09,3,Text search only,0.167
+newest,5b241aa482,2026-06-09,3,Lineage only,0.5
+newest,5b241aa482,2026-06-09,3,Context layer (both),0.5
+newest,8d30bc269c,2026-06-04,9,Text search only,0.5
+newest,8d30bc269c,2026-06-04,9,Lineage only,0.389
+newest,8d30bc269c,2026-06-04,9,Context layer (both),0.625
+newest,13db6b79af,2026-06-01,2,Text search only,1.0
+newest,13db6b79af,2026-06-01,2,Lineage only,0.5
+newest,13db6b79af,2026-06-01,2,Context layer (both),1.0
+newest,aeecbc34e9,2026-06-01,3,Text search only,1.0
+newest,aeecbc34e9,2026-06-01,3,Lineage only,0.333
+newest,aeecbc34e9,2026-06-01,3,Context layer (both),1.0
+newest,b376faedbf,2026-06-01,2,Text search only,1.0
+newest,b376faedbf,2026-06-01,2,Lineage only,0.0
+newest,b376faedbf,2026-06-01,2,Context layer (both),1.0
+newest,e2374bab2f,2026-05-28,4,Text search only,0.333
+newest,e2374bab2f,2026-05-28,4,Lineage only,0.0
+newest,e2374bab2f,2026-05-28,4,Context layer (both),0.167
+newest,02fd6f8660,2026-05-28,4,Text search only,0.75
+newest,02fd6f8660,2026-05-28,4,Lineage only,0.25
+newest,02fd6f8660,2026-05-28,4,Context layer (both),0.667
+newest,6db8c535be,2026-05-21,3,Text search only,1.0
+newest,6db8c535be,2026-05-21,3,Lineage only,0.333
+newest,6db8c535be,2026-05-21,3,Context layer (both),1.0
+newest,82ded47cf1,2026-05-13,6,Text search only,0.667
+newest,82ded47cf1,2026-05-13,6,Lineage only,0.1
+newest,82ded47cf1,2026-05-13,6,Context layer (both),0.567
+newest,05bf2c4d60,2026-05-08,2,Text search only,1.0
+newest,05bf2c4d60,2026-05-08,2,Lineage only,0.5
+newest,05bf2c4d60,2026-05-08,2,Context layer (both),1.0
+newest,9035bbc627,2026-05-07,4,Text search only,0.333
+newest,9035bbc627,2026-05-07,4,Lineage only,0.0
+newest,9035bbc627,2026-05-07,4,Context layer (both),0.333
+newest,e4b26f26e4,2026-05-06,4,Text search only,0.833
+newest,e4b26f26e4,2026-05-06,4,Lineage only,0.417
+newest,e4b26f26e4,2026-05-06,4,Context layer (both),1.0
+newest,7ef854e821,2026-05-05,4,Text search only,1.0
+newest,7ef854e821,2026-05-05,4,Lineage only,0.0
+newest,7ef854e821,2026-05-05,4,Context layer (both),1.0

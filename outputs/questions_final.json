@@ -1,0 +1,15 @@
+{
+ "questions": 30,
+ "right_type": 12,
+ "answer_holds_what_was_asked": 23,
+ "named": [
+  15,
+  15
+ ],
+ "described_in_top3": [
+  5,
+  9
+ ],
+ "wrong_table_answered": 0,
+ "answered_out_of_scope": 0
+}

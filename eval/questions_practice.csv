@@ -1,0 +1,21 @@
+question,intent,table
+Can we put fct_daily_schedule_feeds in the board report?,trust,fct_daily_schedule_feeds
+Is dim_gtfs_datasets safe to use?,trust,dim_gtfs_datasets
+Who would notice if we remove dim_annual_service_agencies?,impact,dim_annual_service_agencies
+We want to rename a field in stg_gtfs_schedule__routes. What gets hit?,impact,stg_gtfs_schedule__routes
+Where does fct_payments_rides_v2 get its data?,origin,fct_payments_rides_v2
+Which raw files are behind dim_schedule_feeds?,origin,dim_schedule_feeds
+What is fct_monthly_route_id_changes?,meaning,fct_monthly_route_id_changes
+Explain bridge_contracts_x_components to me,meaning,bridge_contracts_x_components
+Where should we start with data quality?,fix,
+What is our biggest gap in checks?,fix,
+How many buses ran yesterday?,other,
+Delete the old payments table,other,
+Which table lists contracts between components?,meaning,bridge_contracts_x_components
+I need the hourly count of downloaded real time files,meaning,fct_hourly_rt_feed_files
+Which table shows daily trip activity by shape?,meaning,fct_daily_scheduled_shapes
+What does the Elavon transactions table hold?,meaning,fct_elavon__transactions
+Is the monthly summary of vendors per organization reliable?,trust,fct_monthly_reports_site_organization_gtfs_vendors
+Does anyone depend on the current list of transit services?,impact,dim_services_latest
+What feeds the TIDES vehicle locations table?,origin,fct_tides_vehicle_locations
+Can I rely on the service alerts messages table?,trust,fct_service_alerts_messages

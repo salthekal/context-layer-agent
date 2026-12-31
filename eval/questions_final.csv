@@ -1,0 +1,31 @@
+question,intent,table
+Could I quote numbers from fct_monthly_operator_summary to the minister?,trust,fct_monthly_operator_summary
+Is anyone checking dim_organizations?,trust,dim_organizations
+Has fct_payments_settlements been tested?,trust,fct_payments_settlements
+How sure can I be about fct_vehicle_positions_trip_summaries?,trust,fct_vehicle_positions_trip_summaries
+"If dim_stop_times changes shape, what else needs work?",impact,dim_stop_times
+What goes wrong when int_transit_database__gtfs_datasets_dim is late?,impact,int_transit_database__gtfs_datasets_dim
+Who is using dim_trips right now?,impact,dim_trips
+We plan to retire fct_daily_rt_service_summary. Any objections?,impact,fct_daily_rt_service_summary
+How is fct_scheduled_trips put together?,origin,fct_scheduled_trips
+Show me the lineage of dim_annual_funding_sources,origin,dim_annual_funding_sources
+What sits upstream of fct_observed_trips?,origin,fct_observed_trips
+Which systems supply dim_provider_gtfs_data?,origin,dim_provider_gtfs_data
+Tell me about dim_fare_products,meaning,dim_fare_products
+What do we keep in bridge_fare_systems_x_services?,meaning,bridge_fare_systems_x_services
+I'm new here. What is fct_schedule_feed_downloads for?,meaning,fct_schedule_feed_downloads
+Where can I find daily service totals per feed?,meaning,fct_daily_feed_scheduled_service_summary
+Which table has the hourly summary of trips and service hours by operator?,meaning,fct_operator_hourly_summary
+Is there a table with failed settlements or refunds for Littlepay?,meaning,int_littlepay__unioned_settlements
+Which table tells me what data each product can output?,meaning,bridge_data_schemas_x_products_outputs
+I want routes that were added or removed each month,meaning,fct_monthly_route_id_changes
+Where do we store pathways inside stations?,meaning,dim_pathways
+Can I trust the latest list of stops?,trust,dim_stops_latest
+Is the crosswalk between organizations and feeds dependable?,trust,tides_provider_gtfs_data
+What depends on the table with current organizations?,impact,dim_organizations_latest_with_caltrans_district
+We have budget for one quality project. What should it be?,fix,
+Which tests should come back first?,fix,
+What was the average delay in San Diego in November?,other,
+Predict next year's ridership,other,
+Please update the data for October,other,
+Give me the phone number of the data owner,other,

@@ -1,0 +1,24 @@
+{
+ "older": {
+  "changes": 80,
+  "Text search only": 0.606,
+  "Lineage only": 0.259,
+  "Context layer (both)": 0.696,
+  "gain_vs_text": [
+   0.09,
+   0.033,
+   0.149
+  ]
+ },
+ "newest": {
+  "changes": 41,
+  "Text search only": 0.614,
+  "Lineage only": 0.307,
+  "Context layer (both)": 0.693,
+  "gain_vs_text": [
+   0.079,
+   0.02,
+   0.145
+  ]
+ }
+}
